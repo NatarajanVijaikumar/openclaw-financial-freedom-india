@@ -1,0 +1,9 @@
+# OpenClaw Skill: India Financial Freedom Calculator
+# No external dependencies required for core calculations
+# Optional: pandas for advanced data manipulation (future enhancement)
+
+# Core dependencies (if using with OpenClaw locally)
+# openclaw>=2026.3.23
+
+# Development/testing
+pytest>=7.0
